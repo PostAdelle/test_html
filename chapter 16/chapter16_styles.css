@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro&display=swap');
+
+ *, ::before, ::after {
+    box-sizing: border-box;
+}
+
+
+html{
+    font-size: 16px;
+}
+
+
+@mixin flexbox() {
+  display: -webkit-box;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+}
+
+@mixin flex($values) {
+  -webkit-box-flex: $values;
+  -moz-box-flex:  $values;
+  -webkit-flex:  $values;
+  -ms-flex:  $values;
+  flex:  $values;
+}
+
+@mixin order($val) {
+  -webkit-box-ordinal-group: $val;  
+  -moz-box-ordinal-group: $val;     
+  -ms-flex-order: $val;     
+  -webkit-order: $val;  
+  order: $val;
+}   
+
+h1{
+    font-size: 32px;
+    font-family: 'Orbitron', serif;
+    font-weight: 400;
+    text-align: center;
+    /* border: 1px solid black; */     /*utilize the border to check the size of a box */
+}
+
+.img{
+  width: 460px;
+  height: 580px;
+  margin-bottom: 20px;
+  border-radius: 20px
+  
+}
+
+.gallery{
+  display: flex;
+  align-content: flex-start;
+  justify-content:space-around;
+  flex-flow: row wrap;
+  margin-bottom: 100px
+}
+
+
+
+.container {
+  display: flex;
+  flex-flow: row wrap;
+  align-content: flex-start
+}
+
+
+/* a{
+  border: 1px solid black;
+}   /*                            /* utilize the border to check the size of a box */
+
+a:hover{
+  opacity: .9
+}
+
+ @media (min-width:481px) and (max-width:768px) {
+.img{
+  width: 40%;
+  height: 400px; 
+}
+
+a{
+  width: 40%;
+}            /*make the alink the same size as the img with no link*/
+
+img.link{
+width:100%
+ }           /*make the img in the alink 100% of the alink size*/
+
+ }
+
+@media (max-width:480px) {
+.img{
+  width: 80%;
+  height: 400px; 
+} 
+
+a{
+  width: 80%;
+}  
+
+img.link{
+width:100%
+ } 
+
+} 
+

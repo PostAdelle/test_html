@@ -1,0 +1,9 @@
+CSS Flex Basis (flex-basis) Explained - Beginner Flexbox Tutorial
+https://www.youtube.com/watch?v=qdf9Qa0xJe4&t=632s
+by Front End Beginners
+
+flex-wrap | CSS Flexbox tutorial
+https://www.youtube.com/watch?v=Hb09P-TljcU
+by Scrimba
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/flex

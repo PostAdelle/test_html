@@ -1,0 +1,134 @@
+
+ @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+ *, ::before, ::after {
+    box-sizing: border-box;
+}
+
+body{
+font-family:Inter, sans-serif;
+font-weight: 18px;
+background-color: rgb(254, 250, 255);
+} 
+
+nav {
+    display:float;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 75px; 
+    font-size: 20px;
+}
+
+p{
+text-align: left;
+font-size: 20px;
+}
+
+#contact{
+width:600px;
+height: 300px;
+margin: 20px auto;
+}
+
+.icon{
+  width: 24px;
+  height: 24px;
+
+}
+
+
+footer{
+text-align: center;
+}
+
+#footerP{
+    text-align: center;
+}
+
+#copyright{
+text-align: center;
+}
+/* h1{
+    font-size: 50px;
+    border-top: 5px solid whitesmoke;
+    border-bottom: 5px solid whitesmoke;
+    padding: 20px;
+    text-align: center;
+    margin: 5% 20%;
+    border-radius: 10px;
+} */
+
+
+
+/* ul.ul1 {
+    list-style-type: circle;
+} */
+
+ul.ul2 {
+    list-style-type: none;
+}
+
+li.li1 {
+display: inline;
+margin: 100px;
+} 
+
+a {
+    text-decoration: none;
+}
+
+a:link {
+color: rgb(133, 16, 165);
+text-decoration: none;
+}
+
+a:visited {
+color: gray;
+}
+
+a:hover {
+color: rgb(133, 16, 165);
+text-decoration: underline;
+}
+
+a:active {
+color: darkcyan;
+}
+
+
+/* img{
+display: block;
+margin: auto;
+box-shadow: 5px 5px 5px 5px #777777;
+width: 600px
+} */
+
+/* img.logo{
+    display:float;
+    float: left; 
+} */
+
+
+
+
+
+@media (min-width:481px) and (max-width:768px) {
+p{
+    font-size: 16px;
+}
+
+#contact{
+width:600px;
+height: 300px;
+margin: 20px 10%;
+}
+
+}
+
+@media (max-width:480px) {
+p{
+    font-size: 16px;
+}
+
+}
+

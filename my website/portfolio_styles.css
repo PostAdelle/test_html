@@ -1,0 +1,174 @@
+
+ @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+ *, ::before, ::after {
+    box-sizing: border-box;
+}
+
+
+body{
+font-family:Inter, sans-serif;
+font-weight: 18px;
+background-color: rgb(254, 250, 255);
+} 
+
+nav {
+    display:float;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 75px; 
+    font-size: 20px;
+}
+
+#portfolio{
+     font-weight: bold;
+}
+
+
+#gallery{
+  display: flex;
+  align-content: flex-start;
+  justify-content:space-around;
+  flex-flow: row wrap;
+  margin-bottom: 100px;
+  margin-left: 80px;
+  margin-right: 80px;
+}
+
+.fieldBox{
+  width: 230px;
+  height: 340px;
+  border-top: 5px solid rgb(108, 106, 244);
+  border-bottom: 5px solid rgb(108, 106, 244);
+  margin: 20px 40px;
+}
+
+
+.img{
+  display: block;
+  width: 230px;
+  height: 290px;
+  margin-bottom: 20px;
+  border-radius: 20px
+}
+
+.title{
+  text-align: center;
+  margin: auto;
+}
+
+
+
+footer{
+text-align: center;
+}
+
+#footerP{
+    text-align: center;
+}
+
+#copyright{
+text-align: center;
+}
+/* h1{
+    font-size: 50px;
+    border-top: 5px solid whitesmoke;
+    border-bottom: 5px solid whitesmoke;
+    padding: 20px;
+    text-align: center;
+    margin: 5% 20%;
+    border-radius: 10px;
+} */
+
+
+
+/* ul.ul1 {
+    list-style-type: circle;
+} */
+
+ul.ul2 {
+    list-style-type: none;
+}
+
+li.li1 {
+display: inline;
+margin: 100px;
+} 
+
+a {
+    text-decoration: none;
+}
+
+a:link {
+color: rgb(133, 16, 165);
+text-decoration: none;
+}
+
+a:visited {
+color: gray;
+}
+
+a:hover {
+color: rgb(133, 16, 165);
+text-decoration: underline;
+}
+
+a:active {
+color: darkcyan;
+}
+
+
+/* img{
+display: block;
+margin: auto;
+box-shadow: 5px 5px 5px 5px #777777;
+width: 600px
+} */
+
+/* img.logo{
+    display:float;
+    float: left; 
+} */
+
+
+/* #aboutme {
+    background-color:rgb(240, 240, 240);
+    font-size: 20px;
+    color:rgb(25, 25, 25);
+    text-shadow: 2px 2px 4px #000;
+} */
+
+a:hover{
+  opacity: .7
+}
+
+@media (min-width:481px) and (max-width:768px) {
+h1{font-size: 40px;
+}
+/* img{width:400px
+} */
+div{
+width:350px;
+height: 350px;
+}
+.amazing{
+    font-size: 15px;
+}
+
+}
+
+@media (max-width:480px) {
+h1{font-size: 25px;
+}
+/* img{width:250px
+} */
+div{
+width: 275px;
+height:275px
+}
+.amazing{
+    font-size: 12px;
+}
+
+}
+
